@@ -18,6 +18,8 @@ knitr::opts_chunk$set(
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/biostacreator/mr.MEITests/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/biostacreator/mr.MEITests/actions/workflows/R-CMD-check.yaml)
 [![Codecov test coverage](https://codecov.io/gh/biostacreator/mr.MEITests/graph/badge.svg)](https://app.codecov.io/gh/biostacreator/mr.MEITests)
+[![R-CMD-check](https://github.com/biostahust/mr.MEITests/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/biostahust/mr.MEITests/actions/workflows/R-CMD-check.yaml)
+[![Codecov test coverage](https://codecov.io/gh/biostahust/mr.MEITests/graph/badge.svg)](https://app.codecov.io/gh/biostahust/mr.MEITests)
 <!-- badges: end -->
 
 `mr.MEITests` is an R package for detecting horizontal pleiotropy in two-sample summary-data Mendelian randomization using the modified Egger intercept (MEI) tests. The MEI test is constructed based on a bias-corrected Egger intercept estimator under the null hypothesis of no directional or correlated pleiotropy, accounting for measurement error and winner’s curse. The test statistics are obtained under two allele coding schemes, along with a combined version.
@@ -62,6 +64,10 @@ mr_MEITests(
 ## Documentation
 
 Full documentation website on: https://biostacreator.github.io/mr.MEITests
+
+## Documentation
+
+Full documentation website on: https://biostahust.github.io/mr.MEITests
 
 ## Example
 
